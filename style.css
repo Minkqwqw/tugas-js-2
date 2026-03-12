@@ -1,0 +1,36 @@
+* {
+    font-family: 'Google Sans';
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#data-pegawai {
+    text-align: center;
+}
+
+table {
+    width: 100%;
+    min-width: 600px;
+    text-align: center;
+}
+
+thead td {
+    font-weight: bold;
+    text-align: center;
+    padding: 5px 15px;
+    text-decoration: underline;
+}
+
+tfoot {
+    text-align: center;
+}
+
+tfoot td {
+    background-color: beige;
+    font-weight: bold;
+    padding: 10px 0px;
+}
